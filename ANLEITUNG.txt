@@ -1,0 +1,31 @@
+ELTERNKOMPASS als Offline-App aufs iPad – Anleitung
+===============================================
+
+1) HOCHLADEN (einmalig)
+   Den kompletten Ordner "elternkompass" auf den Webspace laden (FTP oder Dateimanager des Hosters),
+   sodass er z. B. so erreichbar ist:  https://lernkekse.de/apps/elternkompass/
+   - Alle Dateien zusammen im selben Ordner lassen (index.html, sw.js, manifest.webmanifest, icons/, .htaccess).
+   - Die Adresse muss mit https:// beginnen, sonst gibt es keinen Offline-Speicher.
+   - ".htaccess" ist versteckt – im FTP-Programm "versteckte Dateien anzeigen" einschalten.
+   - Nicht über die WordPress-Mediathek hochladen.
+
+2) AUF JEDEM iPad INSTALLIEREN (einmalig, mit Internet)
+   - In Safari die Adresse öffnen und einmal öffnen und ca. 10 Sekunden warten (die App speichert sich im Hintergrund).
+   - Teilen-Symbol > "Zum Home-Bildschirm" > "Hinzufügen".
+   - ELTERNKOMPASS über das neue Symbol starten.
+
+3) TESTEN
+   Flugmodus an, ELTERNKOMPASS über das Symbol öffnen – es muss starten.
+
+4) UPDATES
+   Neue Version über den alten Ordner hochladen. Die iPads holen sie beim nächsten Start mit Internet
+   im Hintergrund; aktiv ist sie ab dem übernächsten Start.
+
+5) GUT ZU WISSEN
+   - Funktioniert genauso auf iPhone, Android-Smartphones und am Computer (Chrome/Edge: "App installieren").
+   - Gemerkte Artikel, Challenge-Fortschritt und Demo-Freigaben bleiben nur auf dem jeweiligen Gerät.
+   - Die Home-Bildschirm-App hat ihren eigenen Speicher, getrennt vom Browser.
+   - PDFs: Button "PDF" antippen, dann im Druckdialog "Als PDF sichern" bzw. Teilen > "In Dateien sichern".
+   - Die Links zu Fachstellen (SCHAU HIN!, klicksafe usw.) brauchen Internet.
+
+Version: e39b60efb9
